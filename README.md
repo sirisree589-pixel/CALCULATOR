@@ -39,3 +39,27 @@ using only Python's built-in libraries.
 ## 🚀 How to Run
 
 Make sure Python is installed, then run:
+
+
+No additional libraries needed —
+tkinter comes built-in with Python!
+
+---
+
+## 📊 Sample Output
+
+A dark themed desktop calculator window
+with full button layout and working display.
+
+---
+
+## 💡 What I Learned
+
+- Building GUI applications using tkinter
+- Event handling with button clicks
+- Grid layout management
+- Input validation and error handling
+- Clean UI design using colors and fonts
+
+---
+
